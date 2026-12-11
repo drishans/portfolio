@@ -5,10 +5,10 @@ role: Research contribution
 stack: ['Python', 'Qt', 'RPyC']
 year: 2024
 length: '~10 months'
-order: 1
+order: 10
 glyph: polar
 topics: ['quantum']
-draft: true
+draft: false
 ---
 
 QuDaQ was the data-acquisition and instrument control layer behind a quantum

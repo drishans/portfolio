@@ -5,10 +5,10 @@ role: Early engineer
 stack: ['Vertex AI', 'ADK', 'RAG', 'SAP BTP', 'Joule']
 year: 2025
 length: 'Ongoing'
-order: 3
+order: 8
 glyph: spectrum
 topics: ['ai']
-draft: true
+draft: false
 ---
 
 As one of the first engineers at the company, I built the retrieval-augmented
