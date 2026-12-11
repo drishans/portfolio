@@ -1,6 +1,6 @@
 ---
 title: Durga Puja Stage Visuals
-summary: Live visuals for a Durga Puja DJ and Dandiya night on a 1248×540 LED wall. Seven hand-written GLSL shaders, generated stills and loops, and beat-cut DJ title takeovers, run in Resolume and Wire.
+summary: Live visuals for a Durga Puja DJ and Dandiya night on a 1248×540 LED wall. Seven GLSL shaders, generated stills and loops, and beat-cut DJ title takeovers, run in Resolume and Wire.
 role: Visuals
 stack: ['GLSL', 'ISF', 'Wire', 'Resolume', 'ComfyUI']
 year: 2026
@@ -23,7 +23,8 @@ GoldRibbons, PrismField, PrismaticTitle, and DiamondKaleidoscope, each an
 editable ISF/GLSL file with its performance controls exposed, so a knob in
 Resolume or Wire moves something musical rather than something technical.
 DiamondKaleidoscope runs as an effect on any source, including a live camera
-on the crowd.
+on the crowd. Two helpers are borrowed and credited in the repo: David
+Hoskins' Hash without Sine and Inigo Quilez's Voronoi border method.
 
 **A generated image library.** 39 stills and 11 loops from local ComfyUI
 workflows, with every prompt and workflow kept in the repo so any frame can be
