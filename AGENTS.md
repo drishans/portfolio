@@ -143,6 +143,9 @@ Prose rules for anything drafted here:
   measurements that survive version churn; version-specific breakage gets
   one short, explicitly dated section that ends with the general recipe
   for re-deriving the fix.
+- **Short by default.** About 600 words of prose, one idea, one figure or
+  snippet, and a "Try it" ending. Readers are learners and tinkerers, so
+  bigger topics become series of short parts.
 - **No invented numbers.** Every figure traces to a committed script
   output or provenance sidecar in a project repo.
 
