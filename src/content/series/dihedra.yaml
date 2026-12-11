@@ -1,0 +1,13 @@
+# A series is one YAML file; posts join it via their `series` frontmatter field.
+title: Dihedra
+description: >-
+  Building an instrument out of a folding phone: a kaleidoscope and an FM drone
+  that share one number, set by the hinge. Short parts, one idea each.
+level: working
+project: dihedra
+topics: ['audio', 'graphics']
+prerequisites:
+  - Rough idea of what a shader and an oscillator are
+  - Comfort reading a few lines of C++ or Metal
+  - An iPhone Duo is optional; the core and the shader preview run anywhere
+draft: true
