@@ -13,12 +13,16 @@ like scaffold text he has not touched, stop and ask before proceeding.
 
 1. Confirm which note is being published. Read it. Verify it currently has
    `draft: true`.
-2. **Set `pubDate` to today.** Note numbers are assigned oldest-first by
-   pubDate across published notes, so a new note must carry a pubDate at
-   least as new as every published note. Backdating renumbers every newer
-   note and breaks the printed numbers. Check with:
-   `grep -H "^pubDate" src/content/writing/*.md` cross-referenced against
-   each file's `draft:` line.
+2. **Set `pubDate`, normally to today.** Note numbers are assigned
+   oldest-first by pubDate across published notes, so a note dated earlier
+   than an already-published note renumbers every newer note and breaks the
+   printed numbers.
+   **Backfill exception:** a note about past work may keep the date that
+   work happened, if (a) the date is on or after the last commit the note
+   cites, and (b) it is later than every already-published note. Publish
+   backfilled notes oldest first, or the earlier ones renumber the later.
+   Check with `grep -rH "^pubDate" src/content/writing/` cross-referenced
+   against each file's `draft:` line.
 3. Flip `draft: false` on the note. Nothing else.
 4. **First part of a new series only:** also flip the series yaml's
    `draft:` in `src/content/series/`, and take the project repo public
@@ -38,6 +42,7 @@ like scaffold text he has not touched, stop and ask before proceeding.
 ## Never
 
 - Never publish a note Drishan has not rewritten.
-- Never backdate a pubDate.
+- Never date a note earlier than an already-published note, or earlier
+  than the work it describes. Backfills follow the exception in step 2.
 - Never delete or rename a published URL. Renames get a 301 in
   `public/_redirects` first, and the old path lives forever.
