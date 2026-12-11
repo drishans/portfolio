@@ -16,8 +16,8 @@ a knob, and every position of every knob has to look intentional.
 ## Inputs are a JSON header
 
 The shaders are written in ISF, the Interactive Shader Format: an ordinary
-GLSL fragment shader with a JSON block at the top declaring its inputs. The
-host reads that block and builds the controls. Here is the header of the
+GLSL fragment shader with a JSON block at the top declaring its inputs, each
+with a name, a type, a default and a range. Here is the header of the
 kaleidoscope effect, trimmed:
 
 ```glsl title="DiamondKaleidoscope.fs"
@@ -34,10 +34,11 @@ kaleidoscope effect, trimmed:
 }*/
 ```
 
-In Resolume, by way of a Wire patch, each of those becomes a labeled slider
-with that range. The `MIN` and `MAX` are design decisions, not limits: they
-fence off the parts of the parameter space that look broken, so nobody can
-reach them in the dark.
+Getting them into Resolume takes a Wire patch: give each input a Float In
+node and copy its default and range from the header. Those become labeled
+sliders in Resolume. The `MIN` and `MAX` are design
+decisions, not limits: they fence off the parts of the parameter space that
+look broken, so nobody can reach them in the dark.
 
 ## Every knob position has to work
 

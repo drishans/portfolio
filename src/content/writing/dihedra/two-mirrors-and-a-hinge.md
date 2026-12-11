@@ -60,8 +60,9 @@ multiples of the modulator, so with the carrier on a D at 146.83 Hz:
 
 - **k = 2** puts partials at 1, 3, 5, 7 … times 146.83 Hz. Every one is a
   multiple of the root. In tune.
-- **k = 2.3** puts them at 1, 1.3, 3.3, 3.6 … times the root. Off the grid,
-  so the drone beats against itself.
+- **k = 2.3** puts them at 1, 1.3, 3.3, 3.6 … times the root. They're no
+  longer multiples of one root, so the drone stops sounding like a single
+  pitch.
 
 The condition for a clean picture and the condition for a clean sound are the
 same condition. The picture seams exactly when the sound detunes, and both
