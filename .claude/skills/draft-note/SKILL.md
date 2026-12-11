@@ -77,7 +77,8 @@ topics, prerequisites, draft: true`.
   `../../assets/figures/...`. Line plots as SVG using the project repo's
   `fieldguide.mplstyle`; spectrograms as PNG on the `#0a0c0f` background.
 - Dates format in UTC. Note numbers derive from pubDate order (oldest is
-  01), so drafts use today's date and get bumped at publish time.
+  01), so drafts use today's date and get bumped at publish time, unless
+  they backfill past work (see the backfill exception in publish-note).
 
 ## Verify before finishing
 

@@ -42,6 +42,7 @@ like scaffold text he has not touched, stop and ask before proceeding.
 ## Never
 
 - Never publish a note Drishan has not rewritten.
-- Never backdate a pubDate.
+- Never date a note earlier than an already-published note, or earlier
+  than the work it describes. Backfills follow the exception in step 2.
 - Never delete or rename a published URL. Renames get a 301 in
   `public/_redirects` first, and the old path lives forever.

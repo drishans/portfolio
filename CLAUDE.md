@@ -64,8 +64,9 @@ topic has published work or writing, so adding a topic is one line.
 **Sorting + numbering live in `src/utils.ts`.** `byOrder` (work: by `order`,
 then recent year), `byDate` (writing: newest first), `pad` (1-based index →
 `"01"`), `noteNumbers` (stable note №s: oldest post = №01 — when publishing a
-draft, set its `pubDate` to the actual publish date; backdating renumbers
-every newer note), `plateNumbers` (one number per plate on every page),
+draft, set its `pubDate` to the actual publish date, or for a backfill the
+date of the work; dating before a published note renumbers every newer
+note, see `publish-note`), `plateNumbers` (one number per plate on every page),
 `readingMinutes` (~200 wpm, code fences excluded),
 `formatDate` (**always UTC** — authored dates parse as UTC midnight, so
 local-timezone formatting would shift them a day between dev and CI). Plate
