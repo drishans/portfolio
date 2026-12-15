@@ -1,10 +1,9 @@
 ---
 title: Woodside Prism
 summary: A production RAG system on Vertex AI and Gemini for a deployment and orchestration platform — retrieval that holds up once real users and real documents arrive.
-role: Early engineer
+role: Founding engineer
 stack: ['Vertex AI', 'ADK', 'RAG', 'SAP BTP', 'Joule']
 year: 2025
-length: 'Ongoing'
 order: 8
 glyph: spectrum
 topics: ['ai']
@@ -12,7 +11,7 @@ draft: false
 ---
 
 As one of the first engineers at the company, I built the retrieval-augmented
-generation pipeline behind our product's assistant — the part that grounds model
+generation pipeline behind the product's assistant — the part that grounds model
 answers in a customer's own documentation and operational data instead of letting
 the model guess.
 
@@ -40,6 +39,4 @@ still produces weak answers.
 
 ## What came out of it
 
-A retrieval system that became core infrastructure for the product. {Add specifics
-here — corpus size, the eval metrics you track, a latency or accuracy improvement,
-or how it changed what the product could promise customers.}
+A retrieval system that became core infrastructure for the product.
