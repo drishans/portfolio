@@ -12,7 +12,7 @@ export const SITE = {
   title: `${FIRST_NAME} ${LAST_NAME} -- Quantum · AI · Systems`,
   /** Default meta description and RSS feed description. */
   description:
-    'Engineer working across quantum computing, AI systems, and the low-level glue between them. Selected work and writing.',
+    'Software engineer working across quantum computing, AI, and sound. Selected projects and short tutorials.',
   /** A one-line role descriptor shown in the hero and header. */
   tagline: 'Quantum · AI · Systems',
   /** Default OG/Twitter share image (place a 1200×630 file in /public). */

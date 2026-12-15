@@ -7,33 +7,34 @@ const tracks = [
   {
     glyph: 'polar' as const,
     name: 'Quantum',
-    body: 'Error characterization, simulation, and data-acquisition tooling for superconducting-qubit systems.',
+    body: 'Simulation on one GPU, a small optimizing compiler, and the measurement tooling I built at NIST.',
   },
   {
     glyph: 'spectrum' as const,
-    name: 'AI Systems',
-    body: 'Retrieval pipelines, agent architectures, and the production plumbing that keeps them in check.',
+    name: 'AI / ML',
+    body: 'Evaluating large language models, and before that, retrieval systems that had to hold up with real users.',
   },
   {
     glyph: 'waveform' as const,
-    name: 'Sound & Signal',
-    body: 'Experimental bass, real-time DSP, and generative visuals - Rust, WebGL, and a lot of late nights.',
+    name: 'Sound & Image',
+    body: 'Physical-modeling instruments, an app you fold to play, live stage visuals, and photographs.',
   },
 ];
 
 const toolkit = [
-  'Python', 'TypeScript', 'Julia', 'Qiskit', 'cuQuantum', 'CUDA', 'Rust', 'Max/MSP',
-  'Vertex AI', 'LangGraph', 'WebAssembly', 'OpenGL', 'Resolume', 'Real-time DSP',
+  'Python', 'TypeScript', 'Rust', 'C++', 'Swift', 'Julia', 'CUDA', 'cuQuantum', 'Qiskit',
+  'Metal', 'GLSL', 'OpenGL', 'Faust', 'WebAssembly', 'Max/MSP', 'Resolume', 'Real-time DSP',
 ];
 
 const currently = [
-  'Building deployment + orchestration software as an early engineer at a Bay Area startup.',
-  'Exploring quantum error characterization on the GPU with cuQuantum.',
-  'Making experimental bass music and the occasional generative visual after hours.',
+  'Evaluating LLMs with Snorkel AI.',
+  'Building Dihedra, an instrument for iPhone Duo.',
+  'Writing short tutorials about the things I build.',
+  'Making bass music and shooting with a Leica.',
 ];
 ---
 
-<Base title="About Me" description="Engineer across quantum computing, AI systems, and sound — and the thread that connects them.">
+<Base title="About Me" description="Software engineer working across quantum computing, AI, and sound, and building a lot on the side.">
   <section class="section">
     <div class="wrap">
       <header class="top">
@@ -43,21 +44,18 @@ const currently = [
 
       <div class="lead prose measure">
         <p>
-          Hi, I'm {SITE.author}; a software engineer who works across quantum computing,
-          AI/ML systems, and the low-level layer that ties them together. I studied CS
-          at CU Boulder through a master's with a numerical computing focus, where I
-          helped build tooling for quantum experiments at NIST. I worked as an AI engineer
-          at a small cybersecurity company after college. I'm currently a founding engineer
-          at a Bay Area startup building deployment and orchestration software.
+          Hi, I'm {SITE.author}, a software engineer working across quantum computing,
+          AI, and sound. I studied computer science at CU Boulder through a master's
+          focused on numerical computing, and built data-acquisition tooling for quantum
+          experiments at NIST along the way. Since then I've worked as an AI engineer at
+          a cybersecurity company and as a founding engineer at a Bay Area startup
+          building deployment and orchestration software.
         </p>
         <p>
-          The constant is a pull toward problems where the abstraction is thin and
-          the details decide everything: characterizing error on real hardware,
-          retrieval that holds up at scale, signal code that has to hit a deadline.
-          That same instinct runs off the clock, where I make experimental bass music
-          and build generative visuals. The look of this site borrows from the
-          engraved-almanac art of that scene: scientific plates, instrument
-          diagrams, and a field humming at the edge of the page.
+          These days I evaluate large language models with Snorkel AI and spend the rest
+          of my time building: a quantum compiler, instruments made from physics, an app
+          you play by folding your phone. Some of it ends up here as a project plate or a
+          short tutorial.
         </p>
         <p class="lead__note">
           This site is a personal project and not affiliated with any of my employers.
