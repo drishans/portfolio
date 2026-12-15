@@ -16,6 +16,15 @@ description: Draft a new field note (blog post), series part, or work plate for 
 3. Work on a `content/<slug>` branch and open a PR. Do not push content
    directly to main.
 
+## Shape: short tutorials for learners and tinkerers
+
+- **About 600 words of prose or fewer** (code blocks don't count). One
+  idea per note. If a topic needs more, it becomes a series of short
+  parts, not one long post.
+- **One figure or one key snippet**, quoted exactly from the repo.
+- **End with a "Try it" section**: one or two commands or steps a reader
+  can run without the author's hardware where possible.
+
 ## Prose style (Drishan's voice)
 
 - **Em-dashes: at most one per two or three notes**, and only where a
@@ -39,7 +48,7 @@ Field note (`src/content/writing/<slug>.md`):
 ---
 title: ...
 description: ...        # one or two sentences, no colon-jamming
-pubDate: YYYY-MM-DD     # today; publishing bumps it (see publish-note)
+pubDate: YYYY-MM-DD     # today, or the date of the work for a backfill (see publish-note)
 tags: ['lowercase', 'freeform']
 topics: ['audio']       # keys of TOPICS in src/consts.ts only
 series:                 # only if part of a series
@@ -68,7 +77,8 @@ topics, prerequisites, draft: true`.
   `../../assets/figures/...`. Line plots as SVG using the project repo's
   `fieldguide.mplstyle`; spectrograms as PNG on the `#0a0c0f` background.
 - Dates format in UTC. Note numbers derive from pubDate order (oldest is
-  01), so drafts use today's date and get bumped at publish time.
+  01), so drafts use today's date and get bumped at publish time, unless
+  they backfill past work (see the backfill exception in publish-note).
 
 ## Verify before finishing
 

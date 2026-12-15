@@ -64,8 +64,9 @@ topic has published work or writing, so adding a topic is one line.
 **Sorting + numbering live in `src/utils.ts`.** `byOrder` (work: by `order`,
 then recent year), `byDate` (writing: newest first), `pad` (1-based index →
 `"01"`), `noteNumbers` (stable note №s: oldest post = №01 — when publishing a
-draft, set its `pubDate` to the actual publish date; backdating renumbers
-every newer note), `plateNumbers` (one number per plate on every page),
+draft, set its `pubDate` to the actual publish date, or for a backfill the
+date of the work; dating before a published note renumbers every newer
+note, see `publish-note`), `plateNumbers` (one number per plate on every page),
 `readingMinutes` (~200 wpm, code fences excluded),
 `formatDate` (**always UTC** — authored dates parse as UTC midnight, so
 local-timezone formatting would shift them a day between dev and CI). Plate
@@ -143,6 +144,9 @@ Prose rules for anything drafted here:
   measurements that survive version churn; version-specific breakage gets
   one short, explicitly dated section that ends with the general recipe
   for re-deriving the fix.
+- **Short by default.** About 600 words of prose, one idea, one figure or
+  snippet, and a "Try it" ending. Readers are learners and tinkerers, so
+  bigger topics become series of short parts.
 - **No invented numbers.** Every figure traces to a committed script
   output or provenance sidecar in a project repo.
 
