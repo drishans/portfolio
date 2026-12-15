@@ -6,8 +6,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A personal portfolio + blog ("Field guide") built with **Astro 7**. Ships as
 static HTML with **zero client-side framework** by design (the only client JS
-is the WebGL hero in `GrainField.astro` and Expressive Code's tiny copy-button
-script on pages with code fences). Node 22+ required. The README is the
+is the WebGL hero in `GrainField.astro`, Expressive Code's tiny copy-button
+script on pages with code fences, and `Epigraph.astro`'s inline quote picker,
+which ships only once `src/quotes.ts` holds more than one quote). Node 22+ required. The README is the
 authoring/deploy guide; this file covers the things you'd otherwise learn only by
 reading several files.
 

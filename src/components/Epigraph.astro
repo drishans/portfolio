@@ -1,0 +1,47 @@
+---
+/**
+ * A quote from the bank in src/quotes.ts, set as a quiet sign-off. The first
+ * quote is rendered statically; when the bank holds more than one, an inline
+ * script (~200 bytes, no bundle) picks a random one per visit. One quote in
+ * the bank means no client JS at all.
+ */
+import { QUOTES } from '../quotes';
+
+const [first] = QUOTES;
+---
+
+<figure class="epigraph">
+  <blockquote class="epigraph__text"><p data-text>{first.text}</p></blockquote>
+  <figcaption class="epigraph__who mono">
+    <span data-who>{first.who}</span><span data-source>{first.source ? `, ${first.source}` : ''}</span>
+  </figcaption>
+</figure>
+{QUOTES.length > 1 && (
+  <script is:inline define:vars={{ quotes: QUOTES }}>
+    const fig = document.currentScript.previousElementSibling;
+    const q = quotes[Math.floor(Math.random() * quotes.length)];
+    fig.querySelector('[data-text]').textContent = q.text;
+    fig.querySelector('[data-who]').textContent = q.who;
+    fig.querySelector('[data-source]').textContent = q.source ? `, ${q.source}` : '';
+  </script>
+)}
+
+<style>
+  .epigraph {
+    margin: var(--s-6) 0 0;
+    padding-top: var(--s-3);
+    border-top: 1px solid var(--hair);
+    max-width: 52ch;
+  }
+  .epigraph__text p {
+    color: var(--silver-dim);
+    font-size: var(--step-0);
+    font-style: italic;
+    line-height: 1.55;
+  }
+  .epigraph__who {
+    display: block;
+    margin-top: 0.6rem;
+    color: var(--mid);
+  }
+</style>
