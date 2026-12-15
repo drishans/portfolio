@@ -6,6 +6,7 @@
  */
 import Base from '../layouts/Base.astro';
 import Glyph from '../components/Glyph.astro';
+import Epigraph from '../components/Epigraph.astro';
 
 const rooms = [
   {
@@ -20,7 +21,7 @@ const rooms = [
     domain: 'audio.drishan.com',
     glyph: 'waveform' as const,
     name: 'Sound',
-    body: 'Field recordings and sounds built from physics — instruments simulated, not sampled. Each piece names the DSP that made it.',
+    body: 'Field recordings and sounds built from physics. In development.',
   },
 ];
 ---
@@ -52,10 +53,7 @@ const rooms = [
         ))}
       </div>
 
-      <p class="colophon">
-        The making-of lives here on the field guide — pieces link back to
-        <a href="/writing/">the notes</a> that explain their own physics.
-      </p>
+      <Epigraph />
     </div>
   </section>
 </Base>
@@ -109,16 +107,4 @@ const rooms = [
     transition: color 0.2s var(--ease);
   }
   .room:hover .room__domain { color: var(--signal); }
-
-  .colophon {
-    margin-top: var(--s-6);
-    color: var(--mid);
-    font-size: var(--step--1);
-    font-style: italic;
-  }
-  .colophon a {
-    color: var(--silver-dim);
-    text-underline-offset: 3px;
-  }
-  .colophon a:hover { color: var(--signal); }
 </style>
