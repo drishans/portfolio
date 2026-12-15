@@ -5,10 +5,10 @@ role: Research contribution
 stack: ['Python', 'Qt', 'RPyC']
 year: 2024
 length: '~10 months'
-order: 1
+order: 10
 glyph: polar
 topics: ['quantum']
-draft: true
+draft: false
 ---
 
 QuDaQ was the data-acquisition and instrument control layer behind a quantum
@@ -41,6 +41,4 @@ that someone else could audit it.
 ## What came out of it
 
 A reusable characterization workflow that made the team's benchmarking runs
-reproducible and easier to interrogate. {TODO: Add a concrete result here — e.g. the
-specific protocols supported, a throughput improvement, or a publication /
-internal report this fed into.}
+reproducible and easier to interrogate.
